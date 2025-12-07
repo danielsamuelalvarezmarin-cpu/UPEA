@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Panel de Estudiante</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+    <div class="container">
+        <h1 class="titulo">Bienvenido al Panel</h1>
+        <div class="button-container">
+            <a href="examen.html" class="btn examen">Examen</a>
+            <a href="notas.html" class="btn notas">Notas</a>
+        </div>
+    </div>
+<style>
+    
+body {
+    font-family: 'Poppins', sans-serif;
+    background: linear-gradient(135deg, #6a11cb, #2575fc);
+    margin: 0;
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+
+.container {
+    text-align: center;
+    background: rgba(255, 255, 255, 0.1);
+    padding: 50px 40px;
+    border-radius: 20px;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.3);
+}
+
+
+.titulo {
+    color: #fff;
+    font-size: 36px;
+    margin-bottom: 40px;
+}
+
+
+.button-container {
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    flex-wrap: wrap;
+}
+
+
+.btn {
+    text-decoration: none;
+    padding: 20px 50px;
+    font-size: 22px;
+    font-weight: 600;
+    border-radius: 12px;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    color: #fff;
+    display: inline-block;
+}
+
+
+.btn.examen {
+    background: #ff4b2b;
+}
+
+.btn.examen:hover {
+    background: #ff416c;
+    transform: translateY(-5px);
+    box-shadow: 0 10px 20px rgba(255, 75, 43, 0.5);
+}
+
+
+.btn.notas {
+    background: #1c92d2;
+}
+
+.btn.notas:hover {
+    background: #f2fcfe;
+    color: #1c92d2;
+    transform: translateY(-5px);
+    box-shadow: 0 10px 20px rgba(28, 146, 210, 0.5);
+}
+
+</style>
+</body>
+</html>
